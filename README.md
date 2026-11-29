@@ -4,7 +4,8 @@
 
 <!-- at-a-glance -->
 > **Skill credentials that carry their own proof: verifiable offline, tamper-evident, scoped and revocable.**  
-> **Result:** 6 PHPUnit tests, all enforced in CI (golden vectors, tamper at every byte, revocation and shares, mandatory expiry and revocation id, endpoint honours revocation) + the same credential verified byte-for-byte by reference verifiers in Python, Kotlin and Swift against shared vectors.  
+> **Result:** 15 PHPUnit tests, all enforced in CI (golden vectors, tamper at every byte, revocation and shares, mandatory expiry and revocation id, endpoint honours revocation) + the same credential verified byte-for-byte by reference verifiers in Python, Kotlin and Swift against shared vectors.  
+> **Mutation score:** **85%**: the tests catch 175 of 204 injected bugs, and every one of the 204 sits in code the tests execute (Infection MSI, 28 Nov 2026; was 77% before targeted tests).  
 > **Reproduce:** `composer install && composer test   # or: php tests/run.php`  
 > ![CI](https://github.com/fhionnghaile/veritas/actions/workflows/ci.yml/badge.svg) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Fhionnghaile/veritas/badge)](https://scorecard.dev/viewer/?uri=github.com/Fhionnghaile/veritas)
 >
