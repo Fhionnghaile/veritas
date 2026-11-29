@@ -1,5 +1,7 @@
 # Veritas — verifiable skill credentials
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Fhionnghaile/veritas/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Fhionnghaile/veritas)
+
 <!-- at-a-glance -->
 > **Skill credentials that carry their own proof: verifiable offline, tamper-evident, scoped and revocable.**  
 > **Result:** 6 PHPUnit tests, all enforced in CI (golden vectors, tamper at every byte, revocation and shares, mandatory expiry and revocation id, endpoint honours revocation) + the same credential verified byte-for-byte by reference verifiers in Python, Kotlin and Swift against shared vectors.  
